@@ -399,6 +399,22 @@
     "thumb_path": "learning/thumb/cleveland-299529-main.webp",
     "thumb_sha256": "441adf17a567a1c5dbd0448a0e452561ec5ad4d13565557c8d913064fcecd52e"
   },
+  "cleveland-423518-main": {
+    "bytes": 4481674,
+    "original_sha256": "20b28fe1b003953c867a6e2d1fc1400a27fa445bac567e9c6c5f0f154c2a44e8",
+    "original_url": "https://openaccess-cdn.clevelandart.org/2020.276.10/2020.276.10_print.jpg",
+    "package": "research-2026-12-01-cleveland-423518/package-v2.json",
+    "path": "learning-assets-archive/cleveland-423518-print.jpg",
+    "reading_bytes": 340840,
+    "reading_path": "learning/reading/cleveland-423518-main.webp",
+    "reading_sha256": "fab74e87e057392cd51165628d75087d072b2a7cb47432a3dc70acb7b4554abf",
+    "rights_note": "克利夫兰艺术博物馆开放数据API本件登记share_license_status=CC0；已下载解码核验（3400×2150）。",
+    "rights_status": "open",
+    "sha256": "20b28fe1b003953c867a6e2d1fc1400a27fa445bac567e9c6c5f0f154c2a44e8",
+    "thumb_bytes": 42892,
+    "thumb_path": "learning/thumb/cleveland-423518-main.webp",
+    "thumb_sha256": "e0675e19fc71be4f3790a33c95ea56a0af6bd9e6a73666f5bdbd5ed42fd2c371"
+  },
   "cleveland-670285-main": {
     "bytes": 4561500,
     "original_sha256": "e846fa397d2febe6e32d6735d0b2726d6ad936de4c30e76802067b2da04bd50f",

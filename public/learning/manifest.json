@@ -794,6 +794,22 @@
     "thumb_path": "learning/thumb/smithsonian-1935-23-21-main.webp",
     "thumb_sha256": "5dec28d0e9f1dacec1f38b049dac5dec94f3f9670ae7233c7f4f5c78f4ffdbbe"
   },
+  "smk-kks1967-247-main": {
+    "bytes": 752796,
+    "original_sha256": "cc48a546709df5e1fe9b855369a0457330c11f3392218fe3dbf2935764c4c828",
+    "original_url": "https://iip-thumb.smk.dk/iiif/jp2/sj139560f_KKS1967_247_crop.tif2.tif.jp2/full/!1600,/0/default.jpg",
+    "package": "research-2026-12-06-smk-kks1967-247/package-v2.json",
+    "path": "learning-assets-archive/smk-kks1967-247-full.jpg",
+    "reading_bytes": 246290,
+    "reading_path": "learning/reading/smk-kks1967-247-main.webp",
+    "reading_sha256": "da1d44a2d6a00b600c42d2a1e4f1b2154d79204d057e51fc6a0668593562af3e",
+    "rights_note": "丹麦国家美术馆SMK本件登记public_domain=true（PDM 1.0）；主图取iip-thumb端点1600×2513版本，已解码核验。",
+    "rights_status": "open",
+    "sha256": "cc48a546709df5e1fe9b855369a0457330c11f3392218fe3dbf2935764c4c828",
+    "thumb_bytes": 27062,
+    "thumb_path": "learning/thumb/smk-kks1967-247-main.webp",
+    "thumb_sha256": "e886c88532bd9a97ffd788f5aec029a94e911ed0300b391374c8390e51f1c6ce"
+  },
   "smk-kks1974-113-main": {
     "bytes": 439773,
     "original_sha256": "0a440e6cdcf0c57b29bbbe8aebef1e609398c8944c5ced9599908c6a388ea783",

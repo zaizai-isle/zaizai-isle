@@ -382,6 +382,22 @@
     "thumb_path": "learning/thumb/cleveland-171296-main.webp",
     "thumb_sha256": "3afc0c5290e994c6bcc1661dca6865c830ec7424324b58d6d6e7b992fdf48b42"
   },
+  "cleveland-1915-581-main": {
+    "bytes": 72305,
+    "original_sha256": "f6d2c1ad0fd657b69695381633468704fa398b49563dece6c78f438b9198be1d",
+    "original_url": "https://piction.clevelandart.org/cma/ump.di?e=E7C9804AB992877AAA5DAD9AC1FC8A9C6DBC53D8EF754B8DE92C25D710C88B90&s=24247294&se=399313166&v=0&f=1915.581_o5.jpg",
+    "package": "research-2026-12-10-cleveland-1915-581/package-v2.json",
+    "path": "learning-assets-archive/cleveland-1915-581-full.jpg",
+    "reading_bytes": 13524,
+    "reading_path": "learning/reading/cleveland-1915-581-main.webp",
+    "reading_sha256": "7444b7f7784b78b444b91360fcad910cc3ebf4c4e86d59cf468dd5404bf9fbfa",
+    "rights_note": "克利夫兰艺术博物馆对象页登记 Open Access（CC0）；piction 端点原图已解码核验 749×524，SHA256 见本条 original_sha256。",
+    "rights_status": "open",
+    "sha256": "f6d2c1ad0fd657b69695381633468704fa398b49563dece6c78f438b9198be1d",
+    "thumb_bytes": 6842,
+    "thumb_path": "learning/thumb/cleveland-1915-581-main.webp",
+    "thumb_sha256": "eef12ca0c97306681f0c2e709178f46bb9dda33bdef4f6c8af859a8a9447e3e9"
+  },
   "cleveland-1928-173-main": {
     "bytes": 534437,
     "original_sha256": "a664ed80e4297e8dec9267c5340745fcb71b9504abbca77082e3fe1b0763dc12",
@@ -637,6 +653,22 @@
     "thumb_bytes": 52950,
     "thumb_path": "learning/thumb/met-36491-main.webp",
     "thumb_sha256": "fe6cfb0d396820b533e1a53b683095a9a2fbfed9d081c2b955b1065e61e4fbad"
+  },
+  "met-384020-main": {
+    "bytes": 301306,
+    "original_sha256": "c613045a531c1d34201e43d9070de15a2b2ec0e71fbcca711b26bb29c15fec0b",
+    "original_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/384020/1298856/main-image",
+    "package": "research-2026-12-08-met-384020/package-v2.json",
+    "path": "learning-assets-archive/met-384020-full.jpg",
+    "reading_bytes": 252458,
+    "reading_path": "learning/reading/met-384020-main.webp",
+    "reading_sha256": "b09bcd7d7dd8c534355753c9b3ee1e7f1c8d6655302d7a610bdc3a28ae39543b",
+    "rights_note": "大都会艺术博物馆对象页与 Open Access 政策登记 Public Domain（CC0 表述见对象页）；IIIF 主图已解码核验 955×1200，SHA256 见本条 original_sha256。",
+    "rights_status": "open",
+    "sha256": "c613045a531c1d34201e43d9070de15a2b2ec0e71fbcca711b26bb29c15fec0b",
+    "thumb_bytes": 51288,
+    "thumb_path": "learning/thumb/met-384020-main.webp",
+    "thumb_sha256": "07d6e8eb434912a4f2306e14ed6550633644099445d4fad7b1e452130c061369"
   },
   "met-436528-main-dp346474": {
     "bytes": 447931,

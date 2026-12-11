@@ -233,6 +233,22 @@
     "thumb_path": "learning/thumb/cleveland-150088-main.webp",
     "thumb_sha256": "9dd3ef3286b45d77aa2787e6ba20a18404f1d169b1467b3c93fb3a6756a33416"
   },
+  "cleveland-151298-main": {
+    "bytes": 2733706,
+    "original_sha256": "9f3fe5f6dbbc6db06b08a86c0fd7810da86f5333c2f5876ef0dd67eac5be6bc0",
+    "sha256": "9f3fe5f6dbbc6db06b08a86c0fd7810da86f5333c2f5876ef0dd67eac5be6bc0",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1983.155/1983.155_print.jpg",
+    "package": "research-2026-12-11-cleveland-151298/package-v2.json",
+    "path": "learning-assets-archive/cleveland-151298-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆对象页登记 Open Access（CC0）；openaccess CDN 原图 1902×1536 已下载解码核验，SHA256 见本条 original_sha256。",
+    "reading_path": "learning/reading/cleveland-151298-main.webp",
+    "reading_bytes": 332798,
+    "reading_sha256": "07552e6e66980450b6ada337b993660e72de39a4e9f184310607f16f1c52a0c3",
+    "thumb_path": "learning/thumb/cleveland-151298-main.webp",
+    "thumb_bytes": 60548,
+    "thumb_sha256": "844f1e6ff89db1feed9931bc0922907232787e62ae09c422bf1ca38bfb68d122"
+  },
   "cleveland-151543-detail-v2": {
     "bytes": 702522,
     "original_sha256": "7d683c010c9deab9c5a2157be66180fdc04163dfbe20c5bc89f7fed29cd5c6c9",
@@ -331,6 +347,22 @@
     "thumb_bytes": 7646,
     "thumb_path": "learning/thumb/cleveland-160885-main.webp",
     "thumb_sha256": "ed3c060fde9e7c9114bcc2612f12b3bce5af9f12f13eeebea1dbde2ff07ff2c1"
+  },
+  "cleveland-160952-main": {
+    "bytes": 4232181,
+    "original_sha256": "0650025309b3d1ca1979c827e4db01200a123433d613b0b885a0f054f0e217ce",
+    "sha256": "0650025309b3d1ca1979c827e4db01200a123433d613b0b885a0f054f0e217ce",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1999.22/1999.22_print.jpg",
+    "package": "research-2026-12-11-cleveland-160952/package-v2.json",
+    "path": "learning-assets-archive/cleveland-160952-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆对象页登记 Open Access（CC0）；openaccess CDN 原图 2966×3400 已下载解码核验，SHA256 见本条 original_sha256。",
+    "reading_path": "learning/reading/cleveland-160952-main.webp",
+    "reading_bytes": 263938,
+    "reading_sha256": "31853371ae7921010e4d9efc745494b2b9e9a4cd64c58773449b244a58ecc973",
+    "thumb_path": "learning/thumb/cleveland-160952-main.webp",
+    "thumb_bytes": 45704,
+    "thumb_sha256": "77df583f49909f741d6c6f1dfb939fbfab745b1118e6d2729197b76683f8e916"
   },
   "cleveland-161233-main": {
     "bytes": 3417875,

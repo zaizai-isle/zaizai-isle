@@ -168,6 +168,22 @@
     "thumb_path": "learning/thumb/cleveland-124089-main.webp",
     "thumb_sha256": "4bfab253314095da00cc6d0c1c5b9bbe385ec2cc79121397798c8f637749e43b"
   },
+  "cleveland-126086-main": {
+    "bytes": 3601604,
+    "original_sha256": "c00590f0e73a01bdcd4c48973f03b994649193a5b30c2f7cfe0b8cb51623715d",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_print.jpg",
+    "package": "research-2026-12-12-cleveland-126086/package-v2.json",
+    "path": "learning-assets-archive/cleveland-126086-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆对象页登记 Open Access（CC0）；openaccess CDN 原图 3400×2270 已下载解码核验，SHA256 见本条 original_sha256。",
+    "sha256": "c00590f0e73a01bdcd4c48973f03b994649193a5b30c2f7cfe0b8cb51623715d",
+    "reading_path": "learning/reading/cleveland-126086-main.webp",
+    "reading_bytes": 307566,
+    "reading_sha256": "93aa80645141531f3d2653c1206459d01c32ccedbc989b2b4dbb33794d8c3769",
+    "thumb_path": "learning/thumb/cleveland-126086-main.webp",
+    "thumb_bytes": 59236,
+    "thumb_sha256": "f3988041e3549e62e1feb95502810dfadc09ff097307d902d4111c72f13f9852"
+  },
   "cleveland-127812-main": {
     "bytes": 1640926,
     "original_sha256": "0cdd29dcfaa35d1ffdd8be6b34f07dd10a47bdb87ade92c1725a9df5736eb21c",
@@ -183,6 +199,22 @@
     "thumb_bytes": 5096,
     "thumb_path": "learning/thumb/cleveland-127812-main.webp",
     "thumb_sha256": "4c88ec9f73710f5ea41e05baae134645ec693f8505e496d729ab8e3bc8ad03eb"
+  },
+  "cleveland-130330-main": {
+    "bytes": 1348954,
+    "original_sha256": "28be6d8faef81ca046806c8c75880c6be863e549fa7563bccea376d848cf2cb7",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1952.95/1952.95_print.jpg",
+    "package": "research-2026-12-12-cleveland-130330/package-v2.json",
+    "path": "learning-assets-archive/cleveland-130330-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆对象页登记 Open Access（CC0）；openaccess CDN 原图 3400×3400 已下载解码核验，SHA256 见本条 original_sha256。",
+    "sha256": "28be6d8faef81ca046806c8c75880c6be863e549fa7563bccea376d848cf2cb7",
+    "reading_path": "learning/reading/cleveland-130330-main.webp",
+    "reading_bytes": 102328,
+    "reading_sha256": "b0a12dbd74e0972638f9a0cfaa21dfecc2edd3bb8a7ee9759a2dff3e3cc2452f",
+    "thumb_path": "learning/thumb/cleveland-130330-main.webp",
+    "thumb_bytes": 18210,
+    "thumb_sha256": "f81ca63be51e737b001c90d250ae152d353d06a555f93bbf150ebf80437a2a9d"
   },
   "cleveland-147016-main": {
     "bytes": 2643198,

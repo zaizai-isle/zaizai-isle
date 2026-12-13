@@ -1153,5 +1153,37 @@
     "thumb_bytes": 36136,
     "thumb_path": "learning/thumb/wassily-chair-cc0-main.webp",
     "thumb_sha256": "a55607bde8be11526bead561073ed03d5000acdf51cff7caf68ff4d20b66d106"
+  },
+  "cleveland-111410-main": {
+    "bytes": 8640004,
+    "original_sha256": "0e020a44487e8e4b97cc92e7508640261e5c99917927b12ec8f243d30f479081",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1929.907/1929.907_print.jpg",
+    "package": "research-2026-12-13-cleveland-111410/package-v2.json",
+    "path": "learning-assets-archive/cleveland-111410-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆开放数据（CC0 登记，nazi-era 标记 false）；openaccess CDN 原图 2157×3400 已下载解码核验，SHA256 见本条 original_sha256。",
+    "sha256": "0e020a44487e8e4b97cc92e7508640261e5c99917927b12ec8f243d30f479081",
+    "reading_path": "learning/reading/cleveland-111410-main.webp",
+    "reading_bytes": 342538,
+    "reading_sha256": "52d76dae450596510a62b3f702a86ce18fd2aa73aae026e43da43d6c63018998",
+    "thumb_path": "learning/thumb/cleveland-111410-main.webp",
+    "thumb_bytes": 59048,
+    "thumb_sha256": "f5def588176fced43674582395a89f29fdbae96a6e41407cd0440f94e082d12b"
+  },
+  "met-923639-main": {
+    "bytes": 228417,
+    "original_sha256": "b7e5a5e9a2baab838ec18ba7e19658b70b6cf78d2f62b09da0fd79b91483d109",
+    "original_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/923639/0/main-image",
+    "package": "research-2026-12-13-met-923639/package-v2.json",
+    "path": "learning-assets-archive/met-923639-full.jpg",
+    "rights_status": "open",
+    "rights_note": "大都会博物馆 API 登记 isPublicDomain=true（公有领域，对应馆藏照 DP-41678-001）；经 Met IIIF main-image 路由下载 1128×1200 已解码核验，SHA256 见本条 original_sha256。",
+    "sha256": "b7e5a5e9a2baab838ec18ba7e19658b70b6cf78d2f62b09da0fd79b91483d109",
+    "reading_path": "learning/reading/met-923639-main.webp",
+    "reading_bytes": 151920,
+    "reading_sha256": "aa9a8c82ea7b05ffa6bf6ac70492d31afd5f41d9e67cd41980295acb554ccf72",
+    "thumb_path": "learning/thumb/met-923639-main.webp",
+    "thumb_bytes": 42124,
+    "thumb_sha256": "441a9056a51196eea0ee71a3964228b27c9574db9e74ecaf7d488ad951a84034"
   }
 }

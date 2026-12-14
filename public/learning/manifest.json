@@ -1185,5 +1185,37 @@
     "thumb_path": "learning/thumb/met-923639-main.webp",
     "thumb_bytes": 42124,
     "thumb_sha256": "441a9056a51196eea0ee71a3964228b27c9574db9e74ecaf7d488ad951a84034"
+  },
+  "cleveland-143846-main": {
+    "bytes": 2427128,
+    "original_sha256": "ba7aead8180be0f27897ca02a5ebfd0a0e22f813cee6c300d3c1c04de5bb7136",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1968.257/1968.257_print.jpg",
+    "package": "research-2026-12-14-cleveland-143846/package-v2.json",
+    "path": "learning-assets-archive/cleveland-143846-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆对象页登记公有领域，API登记share_license_status=CC0、is_nazi_era_provenance=false；原图2529×3400已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "ba7aead8180be0f27897ca02a5ebfd0a0e22f813cee6c300d3c1c04de5bb7136",
+    "reading_path": "learning/reading/cleveland-143846-main.webp",
+    "reading_bytes": 179758,
+    "reading_sha256": "adbae2c262fc0b5dcbc32b3f93b0c514df740cc70eaaa97aebfa8a5e883b7bdc",
+    "thumb_path": "learning/thumb/cleveland-143846-main.webp",
+    "thumb_bytes": 39666,
+    "thumb_sha256": "a45bc42a4f515ec81fdeb17d5425c21b5d0549a778624c513a3bf361545edd3d"
+  },
+  "met-486837-main": {
+    "bytes": 86667,
+    "original_sha256": "4aaa314c1f9df54ccde71b0cc0e384136c71578d0e6e96c2f3cfd44556c918d8",
+    "original_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/486837/0/main-image",
+    "package": "research-2026-12-14-met-486837/package-v2.json",
+    "path": "learning-assets-archive/met-486837-full.jpg",
+    "rights_status": "open",
+    "rights_note": "大都会博物馆API登记isPublicDomain=true（公有领域）；经Met IIIF main-image路由下载951×1200已解码核验，SHA256见本条original_sha256。",
+    "sha256": "4aaa314c1f9df54ccde71b0cc0e384136c71578d0e6e96c2f3cfd44556c918d8",
+    "reading_path": "learning/reading/met-486837-main.webp",
+    "reading_bytes": 64844,
+    "reading_sha256": "db4061bc383371163b72e979d29c4ed896461c6caf1a3da42c4e81ddba991ec9",
+    "thumb_path": "learning/thumb/met-486837-main.webp",
+    "thumb_bytes": 15978,
+    "thumb_sha256": "2225109bb3e96cd2a447037bcc2ce1a85e6a7e9330a3305d6e1509bcee4de115"
   }
 }

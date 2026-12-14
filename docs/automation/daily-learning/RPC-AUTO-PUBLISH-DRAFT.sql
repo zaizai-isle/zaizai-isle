@@ -1,5 +1,6 @@
 -- ============================================================
--- RPC-AUTO-PUBLISH-DRAFT（草案，未执行）
+-- RPC-AUTO-PUBLISH-DRAFT（已于 2026-12-14 由岛主在 Supabase SQL Editor 整段执行；
+-- 执行后经 pg_get_functiondef 核验函数体已含发布表插入逻辑，"通过并发布"一步生效）
 -- 扩展 review_daily_learning_v2：decision='approved' 时在
 -- 同一事务内完成「写审核决定 → 草稿转 approved/owner_approved
 -- → 插入不可变发布记录」，一次点击 = 审核通过 + 发布。

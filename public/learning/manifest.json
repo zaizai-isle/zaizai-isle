@@ -1249,5 +1249,37 @@
     "thumb_path": "learning/thumb/cleveland-99259-main.webp",
     "thumb_bytes": 16536,
     "thumb_sha256": "2d7483ce79c58a8aed4563952d2d09819f4ef0d354be5c23a8cada073f5ccfee"
+  },
+  "cleveland-127728-main": {
+    "bytes": 3577322,
+    "original_sha256": "0fb70e3ba9c6e1ab7d37c2e3d7e4a854e12e53e9d32dec6be3766f6840e12696",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1950.389/1950.389_print.jpg",
+    "package": "research-2026-12-16-cleveland-127728/package-v2.json",
+    "path": "learning-assets-archive/cleveland-127728-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess API登记CC0、is_nazi_era_provenance=false；原图2545×3400已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "0fb70e3ba9c6e1ab7d37c2e3d7e4a854e12e53e9d32dec6be3766f6840e12696",
+    "reading_path": "learning/reading/cleveland-127728-main.webp",
+    "reading_bytes": 55348,
+    "reading_sha256": "b61b5ac15118a3a2fb35ccd60ce80be1e830fef0f1bbbdb51b872e553c10bacd",
+    "thumb_path": "learning/thumb/cleveland-127728-main.webp",
+    "thumb_bytes": 11540,
+    "thumb_sha256": "935dda6313e696d85344b9d6876b0188d10a4b405d00e23b70a3a3c90b6608ba"
+  },
+  "cleveland-169510-main": {
+    "bytes": 1665876,
+    "original_sha256": "a5757da0fa8642b6bf23b89c0dea226013850d2169d4da7d182ea608213e9696",
+    "original_url": "https://openaccess-cdn.clevelandart.org/2011.34/2011.34_print.jpg",
+    "package": "research-2026-12-16-cleveland-169510/package-v2.json",
+    "path": "learning-assets-archive/cleveland-169510-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess API登记CC0、is_nazi_era_provenance=false；原图3400×2532已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "a5757da0fa8642b6bf23b89c0dea226013850d2169d4da7d182ea608213e9696",
+    "reading_path": "learning/reading/cleveland-169510-main.webp",
+    "reading_bytes": 145876,
+    "reading_sha256": "56e70f55308e3204fa377dd113ed269f09ecd8c9888d8b9cb9fa2813c9a1aca3",
+    "thumb_path": "learning/thumb/cleveland-169510-main.webp",
+    "thumb_bytes": 29062,
+    "thumb_sha256": "92bc5ed9b0d62f3ce56878b723856c0f27c8ab39bed9b4109c9822a82396a85f"
   }
 }

@@ -1281,5 +1281,37 @@
     "thumb_path": "learning/thumb/cleveland-169510-main.webp",
     "thumb_bytes": 29062,
     "thumb_sha256": "92bc5ed9b0d62f3ce56878b723856c0f27c8ab39bed9b4109c9822a82396a85f"
+  },
+  "cleveland-439500-main": {
+    "bytes": 3024655,
+    "original_sha256": "68ae85e9278b44f488723495144b4a3838f242db8c60dad7915a67752bc1c059",
+    "original_url": "https://openaccess-cdn.clevelandart.org/2021.65/2021.65_print.jpg",
+    "package": "research-2026-12-18-cleveland-439500/package-v2.json",
+    "path": "learning-assets-archive/cleveland-439500-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess API登记share_license_status=CC0、is_nazi_era_provenance=false；原图2812×3400已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "68ae85e9278b44f488723495144b4a3838f242db8c60dad7915a67752bc1c059",
+    "reading_path": "learning/reading/cleveland-439500-main.webp",
+    "reading_bytes": 250934,
+    "reading_sha256": "6b17497cc7eae5e1bfda072b01f6e230e2a1fe75b0a963d47c7af573bef8c892",
+    "thumb_path": "learning/thumb/cleveland-439500-main.webp",
+    "thumb_bytes": 36962,
+    "thumb_sha256": "f04dfae28848ccc3701803878459889d99c44e35180cc6dda6b239258e8e07f6"
+  },
+  "met-8484-main": {
+    "bytes": 453187,
+    "original_sha256": "df4f9828d335cd794c10257fd04705c2a7c949699e64b1c4264c4c2a03b76f6e",
+    "original_url": "https://images.metmuseum.org/CRDImages/ad/original/36990.jpg",
+    "package": "research-2026-12-18-met-8484/package-v2.json",
+    "path": "learning-assets-archive/met-8484-full.jpg",
+    "rights_status": "open",
+    "rights_note": "大都会博物馆公开API登记isPublicDomain=true；原图2860×2010已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "df4f9828d335cd794c10257fd04705c2a7c949699e64b1c4264c4c2a03b76f6e",
+    "reading_path": "learning/reading/met-8484-main.webp",
+    "reading_bytes": 41944,
+    "reading_sha256": "8a73ebd9412de785612956d0976f063800ea8d1252475489a62b49726c3fd8c2",
+    "thumb_path": "learning/thumb/met-8484-main.webp",
+    "thumb_bytes": 11848,
+    "thumb_sha256": "d36321e58abb6fe02143b4204818ec1992c63a9ea01ee56587ac3d3ddf7309df"
   }
 }

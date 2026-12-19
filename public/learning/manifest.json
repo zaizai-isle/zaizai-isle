@@ -1313,5 +1313,37 @@
     "thumb_path": "learning/thumb/met-8484-main.webp",
     "thumb_bytes": 11848,
     "thumb_sha256": "d36321e58abb6fe02143b4204818ec1992c63a9ea01ee56587ac3d3ddf7309df"
+  },
+  "cleveland-128101-main": {
+    "bytes": 1440571,
+    "original_sha256": "1e5e4dbb240cecdc6e9f70baeb706a57d3877e345b34f597e51edadaff603ecd",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1951.114/1951.114_print.jpg",
+    "package": "research-2026-12-19-cleveland-128101/package-v2.json",
+    "path": "learning-assets-archive/cleveland-128101-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess API登记share_license_status=CC0、is_nazi_era_provenance=false；古代文物（1951年入藏，早于1990年象牙国际贸易禁令），图像再使用权利与对象交易管制无关；原图3400×2964已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "1e5e4dbb240cecdc6e9f70baeb706a57d3877e345b34f597e51edadaff603ecd",
+    "reading_path": "learning/reading/cleveland-128101-main.webp",
+    "reading_bytes": 99002,
+    "reading_sha256": "ddd4239f26dd3eae37e969c8e344ba76b28057eb6ee5f20ba4f565a3b28a1d28",
+    "thumb_path": "learning/thumb/cleveland-128101-main.webp",
+    "thumb_bytes": 24006,
+    "thumb_sha256": "96739b29518454d701f542786dced47541c59abea41ce84ec2d9ea0f564b85d8"
+  },
+  "met-310870-main": {
+    "bytes": 1382017,
+    "original_sha256": "d3c24a63da9a91666f4c1ba40fefa27cab0eb9f78bede0bede9fd559a10b86e5",
+    "original_url": "https://images.metmuseum.org/CRDImages/ao/original/DT1236.jpg",
+    "package": "research-2026-12-19-met-310870/package-v2.json",
+    "path": "learning-assets-archive/met-310870-full.jpg",
+    "rights_status": "open",
+    "rights_note": "大都会博物馆openaccess登记isPublicDomain=true（isHighlight）；对象页明示开放数据与公有领域图像可无限制商用/非商用使用；原图2978×3722已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "d3c24a63da9a91666f4c1ba40fefa27cab0eb9f78bede0bede9fd559a10b86e5",
+    "reading_path": "learning/reading/met-310870-main.webp",
+    "reading_bytes": 76070,
+    "reading_sha256": "914fe50bc89151517e1e45b3d5d0ace216237ea49017012ee52135a1f90fd4f4",
+    "thumb_path": "learning/thumb/met-310870-main.webp",
+    "thumb_bytes": 15486,
+    "thumb_sha256": "6b5377da09578e761ba74de2a33eddc92e8e536d57e9a5da65b61ddf394caead"
   }
 }

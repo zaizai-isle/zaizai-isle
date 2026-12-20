@@ -1345,5 +1345,37 @@
     "thumb_path": "learning/thumb/met-310870-main.webp",
     "thumb_bytes": 15486,
     "thumb_sha256": "6b5377da09578e761ba74de2a33eddc92e8e536d57e9a5da65b61ddf394caead"
+  },
+  "met-308078-main": {
+    "bytes": 2322839,
+    "original_sha256": "effed8add8fa800f59e1947f2c785e77cedc787767c3c9d5a2d5852f53106b92",
+    "original_url": "https://images.metmuseum.org/CRDImages/ao/original/DP-27315-001.jpg",
+    "package": "research-2026-12-20-met-308078/package-v2.json",
+    "path": "learning-assets-archive/met-308078-full.jpg",
+    "rights_status": "open",
+    "rights_note": "大都会博物馆openaccess登记isPublicDomain=true；对象页明示开放数据与公有领域图像可无限制使用；原图1063×4000已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "effed8add8fa800f59e1947f2c785e77cedc787767c3c9d5a2d5852f53106b92",
+    "reading_path": "learning/reading/met-308078-main.webp",
+    "reading_bytes": 158820,
+    "reading_sha256": "e4939c2908eb8d3a069dfde62d20da02aa3a1a475df9623228e1d386fbccbf68",
+    "thumb_path": "learning/thumb/met-308078-main.webp",
+    "thumb_bytes": 17032,
+    "thumb_sha256": "b568634e1bb1a8447b8e9d37dd00e463c8e47398261ddda363331dc1da0701b1"
+  },
+  "met-245838-main": {
+    "bytes": 2544205,
+    "original_sha256": "eaa780e9fb7f7eb7fc10acf976c72aa12d8b70dfb29572d647f20856ff2fbf04",
+    "original_url": "https://images.metmuseum.org/CRDImages/gr/original/DP112917.jpg",
+    "package": "research-2026-12-20-met-245838/package-v2.json",
+    "path": "learning-assets-archive/met-245838-full.jpg",
+    "rights_status": "open",
+    "rights_note": "大都会博物馆openaccess登记isPublicDomain=true；对象页明示开放数据与公有领域图像可无限制使用；原图4000×4000已下载解码核验，SHA256见本条original_sha256。",
+    "sha256": "eaa780e9fb7f7eb7fc10acf976c72aa12d8b70dfb29572d647f20856ff2fbf04",
+    "reading_path": "learning/reading/met-245838-main.webp",
+    "reading_bytes": 186590,
+    "reading_sha256": "8c930d993e82169d465f91256d3adb97f9ed6d5d2dcf44571030be94fb6367ac",
+    "thumb_path": "learning/thumb/met-245838-main.webp",
+    "thumb_bytes": 32706,
+    "thumb_sha256": "51edbe280bdc3ba763a243383dfd064679c55ba7786cd1a70cb8e6244d6a5174"
   }
 }

@@ -1377,5 +1377,37 @@
     "thumb_path": "learning/thumb/met-245838-main.webp",
     "thumb_bytes": 32706,
     "thumb_sha256": "51edbe280bdc3ba763a243383dfd064679c55ba7786cd1a70cb8e6244d6a5174"
+  },
+  "cleveland-679096-main": {
+    "bytes": 5306421,
+    "original_sha256": "d3d200d2c66e5a989a1ea99a460d1eb0deb5cf2bd692dd03054fe33a34ac24a1",
+    "sha256": "d3d200d2c66e5a989a1ea99a460d1eb0deb5cf2bd692dd03054fe33a34ac24a1",
+    "original_url": "https://openaccess-cdn.clevelandart.org/2025.68/2025.68_print.jpg",
+    "package": "research-2026-12-21-cleveland-679096/package-v2.json",
+    "path": "learning-assets-archive/cleveland-679096-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess登记share_license_status=CC0；原图3400×3189已下载解码核验，SHA256见本条original_sha256。",
+    "reading_path": "learning/reading/cleveland-679096-main.webp",
+    "reading_bytes": 358282,
+    "reading_sha256": "5a2efd56618ec8912d85b4241036c761cd016e50ef5aa65c6f02c4df75d6d6a2",
+    "thumb_path": "learning/thumb/cleveland-679096-main.webp",
+    "thumb_bytes": 57890,
+    "thumb_sha256": "8cfc201525f05f2f3f4b634efe7937f3bc922702ff1ef2e71349b2b9e5e47ee8"
+  },
+  "wikimedia-urbino-ideal-main": {
+    "bytes": 1158650,
+    "original_sha256": "a61933c7c0146f9a868cd42c35a2781aed1d8552572b7127b17f917bfa072336",
+    "sha256": "a61933c7c0146f9a868cd42c35a2781aed1d8552572b7127b17f917bfa072336",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/The_Ideal_City_of_Urbino.jpg",
+    "package": "research-2026-12-21-wikimedia-urbino-ideal/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-urbino-ideal-full.jpg",
+    "rights_status": "open",
+    "rights_note": "维基共享资源File:The Ideal City of Urbino.jpg，摄影者Julian Lupyan以CC0 relinquish（AttributionRequired=false）；全分辨率原件6938×2056，因upload.wikimedia对本代理持续限流，存档取同文件官方派生JPEG 3840×1138（同属CC0管线），SHA256见本条original_sha256。",
+    "reading_path": "learning/reading/wikimedia-urbino-ideal-main.webp",
+    "reading_bytes": 116120,
+    "reading_sha256": "d60ca5372ff373a2696879f4bdeb1c35f033c7bf4c84465fd6fc3f412d0ce5d9",
+    "thumb_path": "learning/thumb/wikimedia-urbino-ideal-main.webp",
+    "thumb_bytes": 23612,
+    "thumb_sha256": "c32e5d62b911e148b814997887a60d547f3dfb6013ec67920013f204aa220853"
   }
 }

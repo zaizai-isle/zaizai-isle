@@ -1409,5 +1409,37 @@
     "thumb_path": "learning/thumb/wikimedia-urbino-ideal-main.webp",
     "thumb_bytes": 23612,
     "thumb_sha256": "c32e5d62b911e148b814997887a60d547f3dfb6013ec67920013f204aa220853"
+  },
+  "cleveland-129201-main": {
+    "bytes": 2576558,
+    "original_sha256": "6adff3a56cf46fd4f5883ef559f47f38b67a71e01683896f15e20357c35ecbfb",
+    "sha256": "6adff3a56cf46fd4f5883ef559f47f38b67a71e01683896f15e20357c35ecbfb",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1952.10/1952.10_print.jpg",
+    "package": "research-2026-12-22-cleveland-129201/package-v2.json",
+    "path": "learning-assets-archive/cleveland-129201-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess登记share_license_status=CC0；原图2577×3400已下载解码核验，SHA256见本条original_sha256。",
+    "reading_path": "learning/reading/cleveland-129201-main.webp",
+    "reading_bytes": 185092,
+    "reading_sha256": "cc6fe711f76db1a8191dbb5451c767af78184eb4422e5ecb3b32ae5afffb0fac",
+    "thumb_path": "learning/thumb/cleveland-129201-main.webp",
+    "thumb_bytes": 29682,
+    "thumb_sha256": "f83c1afe9ff872d456030979bacc41bebfed4c44f9a4a04ec680dbe05c03fb79"
+  },
+  "wikimedia-machu-1911-main": {
+    "bytes": 446558,
+    "original_sha256": "c3a27056f679f8ce6bd925d8f24116ab45eeb129ac8f4c720f7f0927185af035",
+    "sha256": "c3a27056f679f8ce6bd925d8f24116ab45eeb129ac8f4c720f7f0927185af035",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Partial_view_of_Machu_Picchu_in_1911.jpg",
+    "package": "research-2026-12-22-wikimedia-machu-1911/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-machu-1911-full.jpg",
+    "rights_status": "open",
+    "rights_note": "维基共享资源File:Partial view of Machu Picchu in 1911.jpg公有领域（1911年耶鲁探险队摄影师H. L. Tucker摄，AttributionRequired=false）；原件1200×1586，因upload.wikimedia对本代理持续限流，存档取同文件官方CDN派生960×1269（PD管线），SHA256见本条original_sha256。",
+    "reading_path": "learning/reading/wikimedia-machu-1911-main.webp",
+    "reading_bytes": 323386,
+    "reading_sha256": "e55a620348837ec2d77b2c92126ad59e0a3bfe3c2e032a785f76f2abaf27e612",
+    "thumb_path": "learning/thumb/wikimedia-machu-1911-main.webp",
+    "thumb_bytes": 58360,
+    "thumb_sha256": "fa5824eb07ef26c5dc383163b81ff7f8cc38430a60755b7028d380a8939cb772"
   }
 }

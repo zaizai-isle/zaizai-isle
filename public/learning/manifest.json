@@ -1441,5 +1441,37 @@
     "thumb_path": "learning/thumb/wikimedia-machu-1911-main.webp",
     "thumb_bytes": 58360,
     "thumb_sha256": "fa5824eb07ef26c5dc383163b81ff7f8cc38430a60755b7028d380a8939cb772"
+  },
+  "cleveland-146102-main": {
+    "bytes": 3387014,
+    "original_sha256": "92baead23a671787882a79f3385431c0cff08cc240d4e32938c5705116a3084a",
+    "sha256": "92baead23a671787882a79f3385431c0cff08cc240d4e32938c5705116a3084a",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1971.29/1971.29_print.jpg",
+    "package": "research-2026-12-23-cleveland-146102/package-v2.json",
+    "path": "learning-assets-archive/cleveland-146102-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess登记share_license_status=CC0；原图3400×1892已下载解码核验，SHA256见本条original_sha256。",
+    "reading_path": "learning/reading/cleveland-146102-main.webp",
+    "reading_bytes": 88978,
+    "reading_sha256": "12d2d17a5f4cff2cd5378ee04540b9d4eafcd3727b4a9e5f1435f706d152e4ea",
+    "thumb_path": "learning/thumb/cleveland-146102-main.webp",
+    "thumb_bytes": 17028,
+    "thumb_sha256": "86e328feaa718429e71da56777070c940247ab71ed27201ba97bab02efc0f2b7"
+  },
+  "wikimedia-dresden-eclipse-main": {
+    "bytes": 308934,
+    "original_sha256": "c3902e1c8f88771900660338dc3c7121f631392411c3ba7d2f7102a38925db99",
+    "sha256": "c3902e1c8f88771900660338dc3c7121f631392411c3ba7d2f7102a38925db99",
+    "original_url": "https://commons.wikimedia.org/wiki/File:Dresden_Codex_pp.58-62_78.jpg",
+    "package": "research-2026-12-23-wikimedia-dresden-eclipse/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-dresden-eclipse-full.jpg",
+    "rights_status": "open",
+    "rights_note": "维基共享资源公有领域（原件2667×1008）；upload直链对本代理持续429限流，存档取同文件官方CDN 1280px派生（PD管线），包内rights_note再记录。",
+    "reading_path": "learning/reading/wikimedia-dresden-eclipse-main.webp",
+    "reading_bytes": 260608,
+    "reading_sha256": "365e902be5a11f1ebd42ceab1b4e9b79a9ae513dd18f4f80bb1084964db42fb6",
+    "thumb_path": "learning/thumb/wikimedia-dresden-eclipse-main.webp",
+    "thumb_bytes": 54778,
+    "thumb_sha256": "9f704c812468e00c0cc6323341017ba81ea5af0bc628abc12f5b32be41708686"
   }
 }

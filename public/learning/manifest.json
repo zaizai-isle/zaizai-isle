@@ -1505,5 +1505,37 @@
     "thumb_path": "learning/thumb/met-324008-main.webp",
     "thumb_bytes": 47624,
     "thumb_sha256": "41ec0f4bb153ba61b30c0d2eaa45f99917b87a903ec748bba034c6d8cfbc1088"
+  },
+  "wikimedia-machu-1911-detail": {
+    "bytes": 134301,
+    "original_sha256": "dde4f3c1ba34c90fbf6fc878d7c5bd8c1252ac5ed62700811b546c2c4d36ab50",
+    "sha256": "dde4f3c1ba34c90fbf6fc878d7c5bd8c1252ac5ed62700811b546c2c4d36ab50",
+    "original_url": "https://commons.wikimedia.org/wiki/File:Partial_view_of_Machu_Picchu_in_1911.jpg",
+    "package": "research-2026-12-22-wikimedia-machu-1911/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-machu-1911-detail-full.jpg",
+    "rights_status": "open",
+    "rights_note": "维基共享公有领域；主图存档（960×1269官方CDN派生）中部偏右石墙区细节裁剪530×500，随主图同权。",
+    "reading_path": "learning/reading/wikimedia-machu-1911-detail.webp",
+    "reading_bytes": 100214,
+    "reading_sha256": "c77f45d5d3e0daf3a2d04b3b0ff597911dd01ce59d48e8384ab6074f5d36452c",
+    "thumb_path": "learning/thumb/wikimedia-machu-1911-detail.webp",
+    "thumb_bytes": 61158,
+    "thumb_sha256": "4b3356e909f95786191b220c06fb416ff08aa6895f794f71a499546ee43e68e5"
+  },
+  "wikimedia-dresden-eclipse-detail": {
+    "bytes": 120762,
+    "original_sha256": "f43460a12e77b99983a8648a0896993436c2e9ab1304e5333a0b29a2a55c26e0",
+    "sha256": "f43460a12e77b99983a8648a0896993436c2e9ab1304e5333a0b29a2a55c26e0",
+    "original_url": "https://commons.wikimedia.org/wiki/File:Dresden_Codex_pp.58-62_78.jpg",
+    "package": "research-2026-12-23-wikimedia-dresden-eclipse/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-dresden-eclipse-detail-full.jpg",
+    "rights_status": "open",
+    "rights_note": "维基共享公有领域；主图存档（1280px官方CDN派生）第2—3页表格区细节裁剪460×440，随主图同权。",
+    "reading_path": "learning/reading/wikimedia-dresden-eclipse-detail.webp",
+    "reading_bytes": 88390,
+    "reading_sha256": "1f5d36306cc3d003936aef5254d43460c8d748ac9b4917ebc47d7fae83537418",
+    "thumb_path": "learning/thumb/wikimedia-dresden-eclipse-detail.webp",
+    "thumb_bytes": 59454,
+    "thumb_sha256": "605e3c740f06be66f722f11e1a2a62751d18b0a3c83eb4aba37faa441961d91f"
   }
 }

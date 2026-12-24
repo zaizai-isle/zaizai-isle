@@ -1473,5 +1473,37 @@
     "thumb_path": "learning/thumb/wikimedia-dresden-eclipse-main.webp",
     "thumb_bytes": 54778,
     "thumb_sha256": "9f704c812468e00c0cc6323341017ba81ea5af0bc628abc12f5b32be41708686"
+  },
+  "cleveland-151974-main": {
+    "bytes": 1738336,
+    "original_sha256": "d4aa829b7a83dbb92fe8eea79a7b467f834280b362a999b99e26db4ff9da94b9",
+    "sha256": "d4aa829b7a83dbb92fe8eea79a7b467f834280b362a999b99e26db4ff9da94b9",
+    "original_url": "https://openaccess-cdn.clevelandart.org/1984.45/1984.45_print.jpg",
+    "package": "research-2026-12-24-cleveland-151974/package-v2.json",
+    "path": "learning-assets-archive/cleveland-151974-full.jpg",
+    "rights_status": "open",
+    "rights_note": "克利夫兰艺术博物馆openaccess登记share_license_status=CC0；原图3400×2457已下载解码核验，SHA256见本条original_sha256。",
+    "reading_path": "learning/reading/cleveland-151974-main.webp",
+    "reading_bytes": 149856,
+    "reading_sha256": "b77a2596e1f253a700d84f03082ce441cf2e8f9e11c8ba31ab1b1b0f0a0170cd",
+    "thumb_path": "learning/thumb/cleveland-151974-main.webp",
+    "thumb_bytes": 13136,
+    "thumb_sha256": "5e1444bb8f76bf7c1239ef3c181e64cf0c3b3309389f3598a3a0371d3bd662ac"
+  },
+  "met-324008-main": {
+    "bytes": 4540273,
+    "original_sha256": "fbf60ffa3f9b1408926aa6c7951bf56e2e803d061d91f18818563bc0411bd00a",
+    "sha256": "fbf60ffa3f9b1408926aa6c7951bf56e2e803d061d91f18818563bc0411bd00a",
+    "original_url": "https://images.metmuseum.org/CRDImages/an/original/DP-16679-001.jpg",
+    "package": "research-2026-12-24-met-324008/package-v2.json",
+    "path": "learning-assets-archive/met-324008-full.jpg",
+    "rights_status": "open",
+    "rights_note": "大都会博物馆开放数据isPublicDomain=true（公有领域）；原图4000×3000已下载解码核验，SHA256见本条original_sha256。",
+    "reading_path": "learning/reading/met-324008-main.webp",
+    "reading_bytes": 325240,
+    "reading_sha256": "59c24d21993dd61d8222d6690811559c159e98512ebae97d6168091bd151a162",
+    "thumb_path": "learning/thumb/met-324008-main.webp",
+    "thumb_bytes": 47624,
+    "thumb_sha256": "41ec0f4bb153ba61b30c0d2eaa45f99917b87a903ec748bba034c6d8cfbc1088"
   }
 }

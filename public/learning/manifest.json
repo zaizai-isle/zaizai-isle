@@ -1537,5 +1537,53 @@
     "thumb_path": "learning/thumb/wikimedia-dresden-eclipse-detail.webp",
     "thumb_bytes": 58288,
     "thumb_sha256": "10d4d97420dfee463b69af9ac693b5cb6c2845c5779519e4ed6f6452210c2b63"
+  },
+  "wikimedia-rsh-upper-main": {
+    "bytes": 1598739,
+    "original_sha256": "49d52da9e50efe39984ae7396d074a551f288dbe060037a7d57ac4770ebbdcac",
+    "sha256": "49d52da9e50efe39984ae7396d074a551f288dbe060037a7d57ac4770ebbdcac",
+    "original_url": "https://commons.wikimedia.org/wiki/File:Rietveld_Schroeder_Huis_Utrecht_Upper_Interior.jpg",
+    "package": "research-2026-12-26-run/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-rsh-upper-full.jpg",
+    "rights_status": "open-commons",
+    "rights_note": "CC BY-SA 4.0（Commons署名Olivermal、2022-05-19摄，文件页许可证模板核验）；建筑本体设计版权与照片授权关系按Commons托管口径处理；派生产品须沿用CC BY-SA同许可并署名。 阅读图1600×1200、首页缩略图640×480，自3840px官方thumb CDN派生等比缩放未放大（原件4000×3000 upload直链持续429）。",
+    "reading_path": "learning/reading/wikimedia-rsh-upper-main.webp",
+    "reading_bytes": 167522,
+    "reading_sha256": "65a731b15f7e0f865c4675ef47cf35f96f64383f539eccaef1b4de9b98ed6b8d",
+    "thumb_path": "learning/thumb/wikimedia-rsh-upper-main.webp",
+    "thumb_bytes": 36454,
+    "thumb_sha256": "e6ff121e13d22fc9360a70d4dde37dca868fdaa4a3e9bc017eb2a8b57f71cb7d"
+  },
+  "wikimedia-rsh-upper-detail-planes": {
+    "bytes": 1598739,
+    "original_sha256": "49d52da9e50efe39984ae7396d074a551f288dbe060037a7d57ac4770ebbdcac",
+    "sha256": "49d52da9e50efe39984ae7396d074a551f288dbe060037a7d57ac4770ebbdcac",
+    "original_url": "https://commons.wikimedia.org/wiki/File:Rietveld_Schroeder_Huis_Utrecht_Upper_Interior.jpg",
+    "package": "research-2026-12-26-run/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-rsh-upper-full.jpg",
+    "rights_status": "open-commons",
+    "rights_note": "CC BY-SA 4.0（Commons署名Olivermal、2022-05-19摄，文件页许可证模板核验）；建筑本体设计版权与照片授权关系按Commons托管口径处理；派生产品须沿用CC BY-SA同许可并署名。 板面层次细节1700×1900，自3840px官方派生原档整数像素1:1直裁（裁切区x0 y0 w0.44271 h0.65972），与阅读图逐像素对照均值差2.71。",
+    "reading_path": "learning/reading/wikimedia-rsh-upper-detail-planes.webp",
+    "reading_bytes": 136982,
+    "reading_sha256": "c43c2663eec4569d9cf33656dcbec3bf40cee96eafd9801631b8c92e6c8edf83",
+    "thumb_path": "learning/thumb/wikimedia-rsh-upper-detail-planes.webp",
+    "thumb_bytes": 29734,
+    "thumb_sha256": "3f18aab782cc3fc7a2d49af0d79fb4c8938ecd6027df6132ee6d5e64214a910c"
+  },
+  "wikimedia-rsh-upper-detail-corner": {
+    "bytes": 1598739,
+    "original_sha256": "49d52da9e50efe39984ae7396d074a551f288dbe060037a7d57ac4770ebbdcac",
+    "sha256": "49d52da9e50efe39984ae7396d074a551f288dbe060037a7d57ac4770ebbdcac",
+    "original_url": "https://commons.wikimedia.org/wiki/File:Rietveld_Schroeder_Huis_Utrecht_Upper_Interior.jpg",
+    "package": "research-2026-12-26-run/package-v2.json",
+    "path": "learning-assets-archive/wikimedia-rsh-upper-full.jpg",
+    "rights_status": "open-commons",
+    "rights_note": "CC BY-SA 4.0（Commons署名Olivermal、2022-05-19摄，文件页许可证模板核验）；建筑本体设计版权与照片授权关系按Commons托管口径处理；派生产品须沿用CC BY-SA同许可并署名。 转角窗细节1240×1750，自3840px官方派生原档整数像素1:1直裁（裁切区x0.67708 y0.01736 w0.32292 h0.60764），与阅读图逐像素对照均值差3.16。",
+    "reading_path": "learning/reading/wikimedia-rsh-upper-detail-corner.webp",
+    "reading_bytes": 164486,
+    "reading_sha256": "9c4ceddf91c44995c4137102e6f42c86dbfa25b4f10ab3ba8f4717d37ccf272b",
+    "thumb_path": "learning/thumb/wikimedia-rsh-upper-detail-corner.webp",
+    "thumb_bytes": 60906,
+    "thumb_sha256": "0e0f9b0710326f8e1b8b6182804e3004e3afcefbffff15d82953f07c98d7502f"
   }
 }

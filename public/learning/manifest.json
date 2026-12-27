@@ -1585,5 +1585,53 @@
     "thumb_path": "learning/thumb/wikimedia-rsh-upper-detail-corner.webp",
     "thumb_bytes": 60906,
     "thumb_sha256": "0e0f9b0710326f8e1b8b6182804e3004e3afcefbffff15d82953f07c98d7502f"
+  },
+  "patent-us3005282-main": {
+    "bytes": 85305,
+    "original_sha256": "9fcec3e3d2272063864faff3c12b1222c95f496c304163173ff16b013ce9ec43",
+    "sha256": "9fcec3e3d2272063864faff3c12b1222c95f496c304163173ff16b013ce9ec43",
+    "original_url": "https://patentimages.storage.googleapis.com/9f/55/d6/72b7a3d99814a7/US3005282-drawings-page-1.png",
+    "package": "research-2026-12-27-run/package-v2.json",
+    "path": "learning-assets-archive/patent-us3005282-sheet1-full.png",
+    "rights_status": "open",
+    "rights_note": "USPTO使用条款页两条原文核对（专利文本与图形typically不受版权限制＋政府制作材料公有领域，页存档研究目录）；文件经Google Patents(USPTO合作方)托管扫描镜像，USPTO原生扫描当日不可达，可达性与许可分开记录。",
+    "reading_path": "learning/reading/patent-us3005282-main.webp",
+    "reading_bytes": 205178,
+    "reading_sha256": "0fcaed64cbfe1fd114ed1cb5527e739f3f4eee5a149407b7685e7b1f333fcbed",
+    "thumb_path": "learning/thumb/patent-us3005282-main.webp",
+    "thumb_bytes": 59660,
+    "thumb_sha256": "80fae39483d4a1be1906cee8351dbdaf90770f0a3737193d115335c0f213ab60"
+  },
+  "patent-us3005282-detail-tubes": {
+    "bytes": 85305,
+    "original_sha256": "9fcec3e3d2272063864faff3c12b1222c95f496c304163173ff16b013ce9ec43",
+    "sha256": "9fcec3e3d2272063864faff3c12b1222c95f496c304163173ff16b013ce9ec43",
+    "original_url": "https://patentimages.storage.googleapis.com/9f/55/d6/72b7a3d99814a7/US3005282-drawings-page-1.png",
+    "package": "research-2026-12-27-run/package-v2.json",
+    "path": "learning-assets-archive/patent-us3005282-sheet1-full.png",
+    "rights_status": "open",
+    "rights_note": "USPTO使用条款页两条原文核对（专利文本与图形typically不受版权限制＋政府制作材料公有领域，页存档研究目录）；文件经Google Patents(USPTO合作方)托管扫描镜像，USPTO原生扫描当日不可达，可达性与许可分开记录。 砖底双环管细节714×950，自原档(2320×3408)整数像素1:1直裁（裁切区x0.52112 y0.18339 w0.30776 h0.27876），与原始扫描逐像素对照均值差0.23、与阅读主图同归一化区域均值差1.18，另做同区视觉比对。",
+    "reading_path": "learning/reading/patent-us3005282-detail-tubes.webp",
+    "reading_bytes": 47046,
+    "reading_sha256": "160a16eb5e0321c66164535a35b1f3527296aa0db803d99b6efd2444146ce75e",
+    "thumb_path": "learning/thumb/patent-us3005282-detail-tubes.webp",
+    "thumb_bytes": 40762,
+    "thumb_sha256": "3fd27be09b2ab3cbb51bbd54edb8057cc093a5a96f9e59636ea8704c0da9568d"
+  },
+  "patent-us3005282-detail-clamp": {
+    "bytes": 85305,
+    "original_sha256": "9fcec3e3d2272063864faff3c12b1222c95f496c304163173ff16b013ce9ec43",
+    "sha256": "9fcec3e3d2272063864faff3c12b1222c95f496c304163173ff16b013ce9ec43",
+    "original_url": "https://patentimages.storage.googleapis.com/9f/55/d6/72b7a3d99814a7/US3005282-drawings-page-1.png",
+    "package": "research-2026-12-27-run/package-v2.json",
+    "path": "learning-assets-archive/patent-us3005282-sheet1-full.png",
+    "rights_status": "open",
+    "rights_note": "USPTO使用条款页两条原文核对（专利文本与图形typically不受版权限制＋政府制作材料公有领域，页存档研究目录）；文件经Google Patents(USPTO合作方)托管扫描镜像，USPTO原生扫描当日不可达，可达性与许可分开记录。 两砖剖面对合细节945×530，自原档整数像素1:1直裁（裁切区x0.44612 y0.45921 w0.40733 h0.15552），与原始扫描逐像素对照均值差0.28、与阅读主图同归一化区域均值差5.71（线条边缘子像素重采样），另做同区视觉比对。",
+    "reading_path": "learning/reading/patent-us3005282-detail-clamp.webp",
+    "reading_bytes": 43058,
+    "reading_sha256": "458b823e964b4081cd2fa0207eb502ca33ed2c27957419c7245c7a4fe3bb4b51",
+    "thumb_path": "learning/thumb/patent-us3005282-detail-clamp.webp",
+    "thumb_bytes": 26928,
+    "thumb_sha256": "3b8da51223598a0b2085dca11afdf5c358343096936833ab88dd011269a97c62"
   }
 }

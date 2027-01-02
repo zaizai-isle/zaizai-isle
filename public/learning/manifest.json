@@ -1953,5 +1953,53 @@
   "thumb_path": "learning/thumb/lycurgus-cup-detail-rimcrack.webp",
   "thumb_bytes": 30638,
   "thumb_sha256": "ad61631ec59fd90c6eb95bc2a680c66fe7182414d2bd83c97111b43bb1647386"
+ },
+ "aic-186387-cross-main": {
+  "original_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Etiopia_centrale%2C_croce_processionale%2C_1450-90_ca.jpg/1920px-Etiopia_centrale%2C_croce_processionale%2C_1450-90_ca.jpg",
+  "package": "research-2027-01-02-run/package-v2.json",
+  "rights_status": "open-commons",
+  "path": "learning-assets-archive/aic-186387-cross-1920.jpg",
+  "bytes": 728039,
+  "sha256": "146f71bbf8fdaf787db561c113c6c52138eb2f4709b7483a215a9e72a3147853",
+  "rights_note": "Sailko（Francesco Bini）摄，Commons文件页当日核对CC BY 3.0（分类含African art in the Art Institute of Chicago）。Commons原档2118×2520；当日经官方thumb通道取得1920×2284常见档位派生（本条original_sha256；3840px请求对更小的原档返回放大版，按既往口径排除），两值分开记录；2027-01-02当日下载。 阅读图1345×1600等比缩小无放大；缩略538×640。",
+  "original_sha256": "146f71bbf8fdaf787db561c113c6c52138eb2f4709b7483a215a9e72a3147853",
+  "reading_path": "learning/reading/aic-186387-cross-main.webp",
+  "reading_bytes": 208802,
+  "reading_sha256": "2e0184e189f18fc5009c0e9aecf8d6730d41f5ac6e959342fe74841e740ef799",
+  "thumb_path": "learning/thumb/aic-186387-cross-main.webp",
+  "thumb_bytes": 53760,
+  "thumb_sha256": "eaefab9bf0ccb76d449ff4fc14f05ce00c3718026325a62eebadc478b2bc4d77"
+ },
+ "aic-186387-cross-detail-birds": {
+  "original_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Etiopia_centrale%2C_croce_processionale%2C_1450-90_ca.jpg/1920px-Etiopia_centrale%2C_croce_processionale%2C_1450-90_ca.jpg",
+  "package": "research-2027-01-02-run/package-v2.json",
+  "rights_status": "open-commons",
+  "path": "learning-assets-archive/aic-186387-cross-detail-birds.jpg",
+  "bytes": 116478,
+  "sha256": "90e1f11dacec3054317814a4e9d36e1c5f0c31f9d379423d702124c86a691933",
+  "rights_note": "Sailko（Francesco Bini）摄，Commons文件页当日核对CC BY 3.0（分类含African art in the Art Institute of Chicago）。Commons原档2118×2520；当日经官方thumb通道取得1920×2284常见档位派生（本条original_sha256；3840px请求对更小的原档返回放大版，按既往口径排除），两值分开记录；2027-01-02当日下载。 细节图《鸟头与铆钉》自当日取得档1:1直裁(620,1300)-(1280,1800)，交付660×500无放大；缩略640×485。",
+  "original_sha256": "90e1f11dacec3054317814a4e9d36e1c5f0c31f9d379423d702124c86a691933",
+  "reading_path": "learning/reading/aic-186387-cross-detail-birds.webp",
+  "reading_bytes": 36890,
+  "reading_sha256": "902f6de55e291b3e4d350f47bdfb63634dbda760902661788bc554b640d05199",
+  "thumb_path": "learning/thumb/aic-186387-cross-detail-birds.webp",
+  "thumb_bytes": 34250,
+  "thumb_sha256": "ee450b4210ca5e00fa2f0312f5b54ac31ae1f05ba80e89740bb733d68d214bfd"
+ },
+ "aic-186387-cross-detail-panel": {
+  "original_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Etiopia_centrale%2C_croce_processionale%2C_1450-90_ca.jpg/1920px-Etiopia_centrale%2C_croce_processionale%2C_1450-90_ca.jpg",
+  "package": "research-2027-01-02-run/package-v2.json",
+  "rights_status": "open-commons",
+  "path": "learning-assets-archive/aic-186387-cross-detail-panel.jpg",
+  "bytes": 228528,
+  "sha256": "3baa20b32a043aa6df5f0f26cfa0e39c4b70de2203d7bb6eb19feacef0d8fc2d",
+  "rights_note": "Sailko（Francesco Bini）摄，Commons文件页当日核对CC BY 3.0（分类含African art in the Art Institute of Chicago）。Commons原档2118×2520；当日经官方thumb通道取得1920×2284常见档位派生（本条original_sha256；3840px请求对更小的原档返回放大版，按既往口径排除），两值分开记录；2027-01-02当日下载。 细节图《空着的中心板》自当日取得档1:1直裁(610,690)-(1310,1290)，交付700×600无放大；缩略640×549。",
+  "original_sha256": "3baa20b32a043aa6df5f0f26cfa0e39c4b70de2203d7bb6eb19feacef0d8fc2d",
+  "reading_path": "learning/reading/aic-186387-cross-detail-panel.webp",
+  "reading_bytes": 102358,
+  "reading_sha256": "f7f88eeb48560e7a5088178c1481adbcfd5664a86e67e33918f92dd7f2c7c8ea",
+  "thumb_path": "learning/thumb/aic-186387-cross-detail-panel.webp",
+  "thumb_bytes": 58708,
+  "thumb_sha256": "44f7184f2e00a571dd9dfdd363e4e1d9035df4d56833123b86ccb4aa121396d1"
  }
 }
